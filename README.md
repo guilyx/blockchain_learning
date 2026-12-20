@@ -2,6 +2,10 @@
 
 Welcome to the Blockchain Learning Cookbook! This guide is structured to help beginners and advanced learners alike understand the key concepts of blockchain technology and decentralized finance (DeFi). Dive into each section below to explore videos and articles that will enhance your understanding, categorized by complexity and theme.
 
+## Learn from this project
+
+After watching, test yourself: 17 flashcards on hashing, Merkle trees, PoW vs PoS, UTXO vs accounts, gas, AMMs, impermanent loss, oracles, staking and scaling in [LEARNING.md](LEARNING.md).
+
 ## Table of Contents
 - [Blockchain Technologies](#blockchain-technologies)
 - [Decentralized Finance (DeFi)](#decentralized-finance-defi)
